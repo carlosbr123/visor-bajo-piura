@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T08:30",
+ "generado": "2026-12-25T08:10",
  "observado": {
   "fuente": "ANA, SNIRH, estación Puente Sánchez Cerro",
   "fecha": "2026-12-22",
@@ -60,16 +60,8 @@
   {
    "clave": "glofas",
    "fuente": "GloFAS v4 (Copernicus CEMS) vía Open-Meteo, corregido con 2014–2020",
-   "consultado": "2026-12-24",
+   "consultado": "2026-12-25",
    "serie": [
-    {
-     "f": "2026-12-24",
-     "med": 349.4,
-     "p25": 349.4,
-     "p75": 349.4,
-     "min": 347.2,
-     "max": 351.6
-    },
     {
      "f": "2026-12-25",
      "med": 303.0,
@@ -293,6 +285,14 @@
      "p75": 509.8,
      "min": 9.7,
      "max": 1351.9
+    },
+    {
+     "f": "2027-01-22",
+     "med": 227.7,
+     "p25": 132.1,
+     "p75": 467.7,
+     "min": 10.5,
+     "max": 1193.4
     }
    ]
   }
