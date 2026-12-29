@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-29T08:13",
+ "generado": "2026-12-29T09:39",
  "observado": {
   "fuente": "ANA, SNIRH, estación Puente Sánchez Cerro",
-  "fecha": "2026-12-22",
-  "Q": 260.1,
+  "fecha": "2026-12-27",
+  "Q": 1445.0,
   "tipo": "medio diario",
   "modo": "servicio web del SNIRH (actualización diaria automática)"
  },
